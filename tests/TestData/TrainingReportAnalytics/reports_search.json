@@ -1,0 +1,17 @@
+[
+  {
+    "searchTerm": "Employee Progress Report",
+    "expectedMatch": "Employee Progress Report",
+    "expectedResult": "match"
+  },
+  {
+    "searchTerm": "Training Session Information",
+    "expectedMatch": "Training Session Information",
+    "expectedResult": "match"
+  },
+  {
+    "searchTerm": "XYZ_NoSuchReport_999",
+    "expectedMatch": "",
+    "expectedResult": "no-match"
+  }
+]
