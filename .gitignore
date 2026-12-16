@@ -15,3 +15,6 @@ node_modules/
 
 # Generated Cucumber reports and browser artifacts
 /reporters/TrainingReportAnalytics/
+
+# Local recruitment source folder
+/OrangeHrm-Recruitment/
