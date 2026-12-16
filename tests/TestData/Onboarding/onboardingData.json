@@ -1,0 +1,45 @@
+{
+  "baseUrl": "https://apurvabirajdar-trials821.orangehrmlive.com",
+  "credentials": {
+    "username": "admin",
+    "password": "12345678"
+  },
+  "onboardingSearchData": [
+    { "name": "Rohan Pawar" },
+    { "name": "Apurva Birajdar" },
+    { "name": "Leila Yasmin Hassan" }
+  ],
+  "textSearchData": [
+    { "text": "Leila", "shouldMatch": true },
+    { "text": "Oliver", "shouldMatch": true },
+    { "text": "NoMatchXYZ", "shouldMatch": false }
+  ],
+  "employeeDetailsData": [
+    {
+      "name": "Leila Yasmin Hassan",
+      "email": "leila.hassan@hushmail.com",
+      "contactNumber": "20-555-6778",
+      "joinedDate": "Tue, 29 Apr 2025"
+    },
+    {
+      "name": "Oliver James Smith",
+      "email": "oliver.smith@me.com",
+      "contactNumber": "44 7700 987654",
+      "joinedDate": "Tue, 29 Apr 2025"
+    },
+    {
+      "name": "Jacob James Robinson",
+      "email": "jacob.robinson@msn.com",
+      "contactNumber": "1 312 555 6789",
+      "joinedDate": "Tue, 29 Apr 2025"
+    }
+  ],
+  "searchTextParams": [
+    "Rohan",
+    "Arjun",
+    "Priya"
+  ],
+  "nonExistentNames": [
+    "sarthak"
+  ]
+}

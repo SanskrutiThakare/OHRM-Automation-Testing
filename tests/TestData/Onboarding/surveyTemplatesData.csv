@@ -1,0 +1,12 @@
+testCase,value,expected
+TC_Surveys_25,Employee Feedback 2027,Employee Feedback 2027
+TC_Surveys_25,Quarterly Pulse Check,Quarterly Pulse Check
+TC_Surveys_25,Work From Home Survey,Work From Home Survey
+TC_Surveys_26,Exit Survey,Exit Survey
+TC_Surveys_26,Event Interest Survey,Event Interest Survey
+TC_Surveys_26,Manager Effectiveness,Manager Effectiveness Survey
+TC_Surveys_27,exit,Exit Survey
+TC_Surveys_27,EVENT,Event Interest Survey
+TC_Surveys_27,employee,Employee
+TC_Surveys_31,,Required
+TC_Surveys_32,Zzzz@123,0
