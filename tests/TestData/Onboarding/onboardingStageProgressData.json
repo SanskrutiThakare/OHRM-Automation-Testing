@@ -1,0 +1,51 @@
+{
+  "baseUrl": "https://apurvabirajdar-trials821.orangehrmlive.com",
+  "credentials": {
+    "username": "admin",
+    "password": "12345678"
+  },
+  "openProgressNewHires": [
+    "abc edf",
+    "Rohan Pawar",
+    "Leila Yasmin Hassan"
+  ],
+  "defaultNewHire": "Rohan Pawar",
+  "switchNewHires": [
+    "Leila Yasmin Hassan",
+    "Jacob James Robinson",
+    "Chloe Marie Bennett"
+  ],
+  "stageDetailsNewHire": "Leila Yasmin Hassan",
+  "stages": [
+    "Welcome New Hire to the Team (Send Welcome Email to the New Hire)",
+    "Self Introduction (Submit Self Introduction)",
+    "New Hire's Joining Announcement Email (Send New Hire's Joining Announcement Email)",
+    "References (Submit Professional/Academic References)",
+    "Personal Details (Submit Personal Details)",
+    "Contact Details (Submit Contact Details)"
+  ],
+  "progressComparisonData": [
+    { "name": "abc edf", "listPercent": "0%", "progressCount": "0/12", "filledSegments": 0 },
+    { "name": "Daniel Lopez", "listPercent": "8%", "progressCount": "1/12", "filledSegments": 1 },
+    { "name": "Arjun Mehra", "listPercent": "25%", "progressCount": "3/12", "filledSegments": 3 },
+    { "name": "Jacob James Robinson", "listPercent": "41%", "progressCount": "5/12", "filledSegments": 5 },
+    { "name": "Leila Yasmin Hassan", "listPercent": "50%", "progressCount": "6/12", "filledSegments": 6 },
+    { "name": "Chloe Marie Bennett", "listPercent": "58%", "progressCount": "7/12", "filledSegments": 7 }
+  ],
+  "layoutVerification": {
+    "pageTitle": "Preboarding Stage Progress",
+    "switchPlaceholder": "Switch Preboarding New Hire",
+    "totalSegments": 12,
+    "expectedStages": [
+      "Welcome New Hire to the Team",
+      "Self Introduction",
+      "New Hire's Joining Announcement Email",
+      "References",
+      "Personal Details",
+      "Contact Details"
+    ]
+  },
+  "noEmailNewHire": "abc edf",
+  "welcomeStageTitle": "Welcome New Hire to the Team",
+  "missingSwitchName": "Sarthak"
+}
