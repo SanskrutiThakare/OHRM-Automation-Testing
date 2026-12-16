@@ -1,0 +1,12 @@
+{
+  "cucumber.features": [
+    "BDD/features/TrainingReportAnalytics/**/*.feature"
+  ],
+  "cucumber.glue": [
+    "BDD/StepDefinitions/**/*.js"
+  ],
+  "code-runner.showRunIconInEditorTitleMenu": false,
+  "files.associations": {
+    "*.feature": "gherkin"
+  }
+}

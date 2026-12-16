@@ -1,0 +1,33 @@
+{
+  "name": "ohrm-training-reports-analytics",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:pom": "npx playwright test",
+    "test:bdd": "npx cucumber-js --format progress",
+    "test:course": "npx cucumber-js --profile course --format progress",
+    "test:session": "npx cucumber-js --profile session --format progress",
+    "test:session:failures": "npx cucumber-js --profile session-failures --format progress",
+    "test:reports": "npx cucumber-js --profile reports --format progress",
+    "test:report-management": "npx cucumber-js --profile report-management --format progress",
+    "test:bdd:all-browsers": "node runners/testRunner.js",
+    "test:bdd:login": "npx cucumber-js --profile login --name \"Login with valid credentials\" --format progress",
+    "test:bdd:report": "npx cucumber-js",
+    "test:course:report": "npx cucumber-js --profile course",
+    "test:session:report": "npx cucumber-js --profile session",
+    "test:reports:report": "npx cucumber-js --profile reports",
+    "test:report-management:report": "npx cucumber-js --profile report-management",
+    "test:bdd:login:report": "npx cucumber-js --profile login --name \"Login with valid credentials\""
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "cucumber-js-extent": "^0.1.0",
+    "exceljs": "^4.4.0",
+    "playwright": "^1.65.2"
+  }
+}
