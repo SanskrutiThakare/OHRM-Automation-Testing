@@ -18,3 +18,6 @@ node_modules/
 
 # Local recruitment source folder
 /OrangeHrm-Recruitment/
+
+# Local leave management source folder
+/Leave_Management/
