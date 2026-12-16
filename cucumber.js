@@ -46,6 +46,8 @@ const featureFiles = {
 
 const defaultFeatureFiles = [
   ...featureFiles.course,
+  ...featureFiles.session,
+  ...featureFiles.reports,
   ...featureFiles.reportManagement,
 ];
 
