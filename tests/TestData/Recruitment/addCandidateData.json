@@ -1,0 +1,23 @@
+[
+  {
+    "firstName": "Amit",
+    "lastName": "Kulkarni",
+    "email": "amit.kulkarni@test.com",
+    "contact": "9922012345",
+    "vacancy": "Sales Manager"
+  },
+  {
+    "firstName": "Sneha",
+    "lastName": "Deshmukh",
+    "email": "sneha.deshmukh@test.com",
+    "contact": "9890123456",
+    "vacancy": "IT Executive"
+  },
+  {
+    "firstName": "Rohit",
+    "lastName": "Jadhav",
+    "email": "rohit.jadhav@test.com",
+    "contact": "9767012345",
+    "vacancy": "Software Architect"
+  }
+]
