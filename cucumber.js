@@ -42,6 +42,15 @@ const featureFiles = {
   reportManagement: ['BDD/features/TrainingReportAnalytics/report_management.feature'],
   session: ['BDD/features/TrainingReportAnalytics/session_scheduling.feature'],
   login: ['BDD/features/TrainingReportAnalytics/login.feature'],
+  employeeManagement: [
+    'BDD/features/EmployeeManagement/AddEmployee.feature',
+    'BDD/features/EmployeeManagement/CreateLoginDetails.feature',
+    'BDD/features/EmployeeManagement/JobDetails.feature',
+    'BDD/features/EmployeeManagement/Navigation.feature',
+    'BDD/features/EmployeeManagement/Onboarding.feature',
+    'BDD/features/EmployeeManagement/PersonalDetails.feature',
+    'BDD/features/EmployeeManagement/employee/ExcelCellData.feature',
+  ],
 };
 
 const defaultFeatureFiles = [
@@ -110,6 +119,10 @@ module.exports = {
   login: createProfile({
     paths: featureFiles.login,
     reportName: 'login',
+  }),
+  'employee-management': createProfile({
+    paths: featureFiles.employeeManagement,
+    reportName: 'employee-management',
   }),
   functional: createProfile({
     paths: defaultFeatureFiles,
