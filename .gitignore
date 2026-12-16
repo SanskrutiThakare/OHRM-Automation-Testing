@@ -10,5 +10,8 @@ node_modules/
 # Local credentials
 .env
 
+# Local employee management files
+/Employee_Management/
+
 # Generated Cucumber reports and browser artifacts
 /reporters/TrainingReportAnalytics/

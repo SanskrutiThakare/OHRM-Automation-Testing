@@ -1,0 +1,9 @@
+{
+  "description": "TC_027 data sheet: invalid contract date pairs, each tried with every Employment Status. Add rows to invalidContractDates or employmentStatuses to test more.",
+  "employmentStatuses": ["Full-Time Permanent", "Full-Time Contract"],
+  "invalidContractDates": [
+    { "label": "end date before start date",     "start": "01 Dec 2026", "end": "01 Nov 2026" },
+    { "label": "end date one day before start",  "start": "15 Jan 2027", "end": "14 Jan 2027" },
+    { "label": "end date left blank",            "start": "01 Dec 2026", "end": "" }
+  ]
+}
